@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 Aircraft Manager creates a new aircraft model for the selected nation. **In-game aircraft validation remains pending**, so use a separate campaign copy when testing a created model.
 
@@ -20,6 +20,8 @@ Statistics are game values rather than guaranteed real-world performance measure
 Closing the manager without Apply abandons the proposed model. If the action buttons are below the visible area, increase the window height.
 
 > **Screenshot to add:** Aircraft Manager showing aircraft type, campaign design year, equivalent-year slider, source model, and editable statistics.
+
+If the save contains no aircraft models, Privateer displays an informational message titled **Aircraft Manager**: "No aircraft are detected in this save". No creation window opens because creation needs an existing saved model. This behavior is available in development **0.9.8.1**; malformed aircraft data still reports an error.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
