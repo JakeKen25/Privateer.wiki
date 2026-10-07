@@ -13,7 +13,7 @@ Select **Save configuration** to finish setup. **Skip for now** postpones it, so
 
 Open **Settings** at the bottom right of the main window to change these preferences later. In Settings, **Apply** saves preferences immediately; **Cancel** leaves them unchanged. These preferences are separate from campaign edits.
 
-> **Screenshot to add:** First Run Configuration or Settings, showing the game folder, save parent folder, and enabled backups.
+<img width="631" height="365" alt="image" src="https://github.com/user-attachments/assets/3e1c9f00-960f-4564-9fde-754ad85576cf" />
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
