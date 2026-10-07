@@ -10,7 +10,7 @@ Checked October 7, 2026.
 | Technology | Area sliders and individual unlock checkboxes | Adds striped rows and synchronized selection radio buttons |
 | Colonies | Broader home-area protection | Locks individual home provinces with saved Value at least 200; other possessions in a home area remain transferable |
 | Ship transfers | Transfers existing hulls and preserves original builder | Corrected status labels and museum-status handling |
-| Aircraft | Model creation requires an existing saved model | Empty model lists show a friendly informational message |
+| Aircraft | Model creation requires an existing saved model | Manager opens with empty model lists and can create the first model using built-in defaults; in-game validation pending |
 | Submarines | Read-only inventory | Menu label adds (WIP); remains read-only |
 | Budget | Numeric estimates and ±10% balance planning range | Removes bottom information panel and assumption editor; default calculations and ±10% range unchanged; calculations still under review |
 
