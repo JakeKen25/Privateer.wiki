@@ -1,4 +1,4 @@
-Checked October 6, 2026.
+Checked October 7, 2026.
 
 ## Published release and development build
 
@@ -11,7 +11,7 @@ Checked October 6, 2026.
 | Colonies | Broader home-area protection | Locks individual home provinces with saved Value at least 200; other possessions in a home area remain transferable |
 | Ship transfers | Transfers existing hulls and preserves original builder | Corrected status labels and museum-status handling |
 | Submarines | Read-only inventory | Remains read-only |
-| Budget | Numeric estimates and ±10% balance planning range | Calculations still under review |
+| Budget | Numeric estimates and ±10% balance planning range | Removes bottom information panel and assumption editor; default calculations and ±10% range unchanged; calculations still under review |
 
 ## Validation status
 
