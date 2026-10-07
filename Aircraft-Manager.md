@@ -5,7 +5,7 @@ Aircraft Manager creates a new aircraft model for the selected nation. **In-game
 1. Choose **Aircraft type**. This determines the role and which statistics are shown.
 2. Select **Equivalent year (stats)** before making manual changes. The slider loads stored defaults for the selected type and year.
 3. Set **Manufacturer** and **Model name**. Privateer is the default manufacturer; the dropdown also lists manufacturers already used by the nation.
-4. Review **Saved source model**. Privateer suggests a compatible existing model to supply the remaining saved fields. You can select another source and filter between **Selected nation** and **All nations**.
+4. If the save already contains aircraft, review **Saved source model**. Privateer suggests a compatible existing model to supply the remaining saved fields. You can select another source and filter between **Selected nation** and **All nations**.
 5. Adjust the visible statistics, carrier capability, and available aircraft stock as appropriate. Scroll through the panel to reach additional fields.
 6. Choose **Apply** to add the model to the loaded campaign, then Save or Save As.
 
@@ -21,7 +21,7 @@ Closing the manager without Apply abandons the proposed model. If the action but
 
 > **Screenshot to add:** Aircraft Manager showing aircraft type, campaign design year, equivalent-year slider, source model, and editable statistics.
 
-If the save contains no aircraft models, Privateer displays an informational message titled **Aircraft Manager**: "No aircraft are detected in this save". No creation window opens because creation needs an existing saved model. This behavior is available in development **0.9.8.1**; malformed aircraft data still reports an error.
+If the save contains no aircraft models, the manager still opens. The empty list says **"No aircraft are detected in this save"**. Choose a type, adjust the statistics, and select **Apply** to create the first model using built-in defaults; no saved source model is required. This is available in development **0.9.8.1**. Creating a model does not create squadrons or unlock aviation technology. First-model creation still needs in-game validation, especially in campaigns before aviation is available.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
