@@ -51,3 +51,8 @@ Screenshots are being added. Existing screenshot callouts identify the view that
 - [Technical and research guides](https://github.com/JakeKen25/Privateer/tree/develop/guides)
 
 Privateer is not affiliated with the developers or publisher of Rule the Waves 3. The core software was developed using ChatGPT Codex with human research, testing, and design direction.
+
+
+## Keeping the wiki current
+
+All Privateer changes must be reflected in the wiki as part of the same task. Update affected instructions, limitations, validation status, version notes, and screenshots or screenshot callouts before considering the change complete. Keep published-release behavior distinct from development-only features.
