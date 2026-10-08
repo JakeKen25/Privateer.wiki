@@ -12,7 +12,7 @@ The main table shows nations, the player marker, funds, base resources, and ship
 
 **Reload** rereads the selected campaign. Privateer asks before discarding applied but unsaved changes.
 
-<img width="910" height="600" alt="image" src="https://github.com/user-attachments/assets/1feab4ec-1c80-44f4-a149-51b5bf0d11c4" />
+<img width="907" height="603" alt="image" src="https://github.com/user-attachments/assets/8aa1a86d-4bd0-4010-a2e8-cc29ddf7bf0f" />
 
 ## Understanding Stage Apply and Save
 
