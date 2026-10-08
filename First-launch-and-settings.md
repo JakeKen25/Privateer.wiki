@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 **First Run Configuration** appears before initial setup is complete. Confirm the following locations and backup options.
 
@@ -14,6 +14,12 @@ Select **Save configuration** to finish setup. **Skip for now** postpones it, so
 Open **Settings** at the bottom right of the main window to change these preferences later. In Settings, **Apply** saves preferences immediately; **Cancel** leaves them unchanged. These preferences are separate from campaign edits.
 
 <img width="631" height="365" alt="image" src="https://github.com/user-attachments/assets/3e1c9f00-960f-4564-9fde-754ad85576cf" />
+
+## Dark mode
+
+In development **0.9.8.1**, enable **Dark mode** in Settings and choose **Apply**. The theme changes immediately and is remembered on the next launch. Clear the checkbox and Apply to return to light mode, the default. Cancel leaves the theme unchanged.
+
+The main window, managers, text areas, menus, and striped tables use the selected theme. Windows-owned file pickers, message dialogs, and title bars may follow the Windows theme instead. This preference does not change game saves.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
