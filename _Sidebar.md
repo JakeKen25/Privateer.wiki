@@ -30,4 +30,6 @@
 - [A first edit on a separate copy](https://github.com/JakeKen25/Privateer/wiki/A-first-edit-on-a-separate-copy)
 - [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
 
+- [Feature requests and bug reports](https://github.com/JakeKen25/Privateer/wiki/Feature-requests-and-bug-reports)
+
 [Downloads](https://github.com/JakeKen25/Privateer/releases) · [Issues](https://github.com/JakeKen25/Privateer/issues)
