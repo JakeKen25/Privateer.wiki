@@ -13,7 +13,7 @@ For example, **Set value** with **10000** sets funds to 10,000. **Adjust by amou
 
 ## Reading the budget calculator
 
-**The calculator remains an estimate.** Its underlying calculations are still under review, and further clarification from the game developer is pending. It should not be treated as an exact prediction of RTW3's budget.
+**The calculator remains an estimate.** Its underlying calculations are still under review, and improvements are expected in future releases. It should not be treated as an exact prediction of RTW3's budget.
 
 The panel updates as you type and shows numeric estimates for yearly and monthly income, maintenance, construction, naval aircraft, research, extra training, intelligence, total expenses, and monthly balance. **All-active maintenance** is a separate reference estimate and is not added to expenses a second time.
 
