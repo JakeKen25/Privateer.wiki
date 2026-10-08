@@ -9,7 +9,7 @@ This manager edits **Funds**, **Base resources**, and **Unrest level**, and disp
 
 For example, **Set value** with **10000** sets funds to 10,000. **Adjust by amount** adds or subtracts the entered amount. **Adjust by percentage** increases or decreases the current value by that percentage.
 
-> **Screenshot to add:** Economy and Unrest Manager with projected values, the budget breakdown, and the monthly balance range.
+<img width="552" height="602" alt="image" src="https://github.com/user-attachments/assets/285253b9-25ee-466d-98f7-733d09942ab5" />
 
 ## Reading the budget calculator
 
