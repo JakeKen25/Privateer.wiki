@@ -1,4 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9.1**, October 8, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 **Close Rule the Waves 3 before editing a campaign.** Keep a known-good copy of the complete save folder.
 
@@ -19,10 +19,12 @@ The main table shows nations, the player marker, funds, base resources, and ship
 Changes pass through these steps:
 
 1. **Edit or Stage:** prepare changes inside a manager. Some managers have a separate **Stage** or **Stage transfer** button for a pending list.
-2. **Apply:** copy the manager's changes into Privateer's loaded campaign in memory.
+2. **Apply:** copy the manager's changes into Privateer's loaded campaign in memory. Aircraft Manager uses **Create** for this step and stays open so you can create additional models.
 3. **Save or Save As:** write the applied changes to disk from the main window.
 
 **Cancel** discards the current dialog's pending edits. Where available, **Reset changes** restores the state from when that manager opened. Neither is an undo button for edits already saved to disk.
+
+In Aircraft Manager, **Close** discards uncreated form edits but retains models already added with **Create**. Save or Save As is still required to write those models to disk.
 
 A progress animation appears during longer operations. Wait for loading, validation, or saving to finish before starting another operation.
 
