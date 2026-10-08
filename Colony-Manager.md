@@ -16,7 +16,7 @@ Value, Oil, and Base are informational columns in this manager. Value is not a v
 
 Click column headings to sort. **Reset changes** clears pending ownership transfers. A missing or unsupported campaign map can make colony management unavailable.
 
-> **Screenshot to add:** Colony Manager with a locked home province, a transferable possession in the same map area, and the Value column.
+<img width="1008" height="738" alt="image" src="https://github.com/user-attachments/assets/5425559d-4a26-464a-a8a4-bb4ba21f0eef" />
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
