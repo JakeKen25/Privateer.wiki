@@ -46,7 +46,7 @@ Screenshots are being added. Existing screenshot callouts identify the view that
 
 ## Feature requests, changes, and bug reports
 
-See [Feature requests and bug reports](https://github.com/JakeKen25/Privateer/wiki/Feature-requests-and-bug-reports) for how to submit a request through GitHub and what details to include. If you cannot submit through GitHub, you can **message spudnik on the NWS forums**.
+See [Feature requests and bug reports](https://github.com/JakeKen25/Privateer/wiki/Feature-requests-and-bug-reports) for how to submit a request through GitHub and what details to include. If you cannot submit through GitHub, you can email **[PrivateerEditor@gmail.com](mailto:PrivateerEditor@gmail.com)**.
 
 ## Project links
 
