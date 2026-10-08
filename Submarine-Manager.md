@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 Submarine Manager provides a **read-only inventory** of the selected nation's submarine records, including construction and historical entries. Viewing records does not change the campaign and requires no save.
 
@@ -16,7 +16,7 @@ Creating, renaming, transferring, removing, and editing submarines are not avail
 
 > **Screenshot to add:** Submarine Manager with a state filter, selected submarine, and exact saved fields.
 
-In development **0.9.8.1**, choose **Submarine Manager (WIP)** in the nation right-click menu. The WIP label marks the unfinished editing features; the existing read-only inventory still works.
+In **0.9.9**, choose **Submarine Manager (WIP)** in the nation right-click menu. The WIP label marks the unfinished editing features; the existing read-only inventory still works.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
