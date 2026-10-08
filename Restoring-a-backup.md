@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 Retained backup folders use the original slot name followed by `_backup_` and a timestamp. Find them beside the original save or in the custom Backup location. The Save confirmation reports the location.
 
