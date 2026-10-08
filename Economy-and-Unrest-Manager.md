@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 This manager edits **Funds**, **Base resources**, and **Unrest level**, and displays an estimated budget breakdown.
 
@@ -25,9 +25,9 @@ This range is a planning allowance, not a measured confidence interval or a guar
 
 ## Current interface
 
-Development **0.9.8.1** removes the bottom information panel and **Estimate assumptions…** button and dialog. The built-in default calculations, estimated/provisional labels, and ±10% monthly-balance range are unchanged. Published **0.9.8** retains the older controls.
+Privateer **0.9.9** removes the bottom information panel and **Estimate assumptions…** button and dialog. The built-in default calculations, estimated/provisional labels, and ±10% monthly-balance range are unchanged. The older **0.9.8** release retains the older controls.
 
-Only Funds, Base resources, and Unrest level are editable campaign values in this manager. Invalid input displays an error until corrected. See the [budget calculation guide](https://github.com/JakeKen25/Privateer/blob/develop/guides/BUDGET_ESTIMATES.md) for the reference costs and unresolved calculations.
+Only Funds, Base resources, and Unrest level are editable campaign values in this manager. Invalid input displays an error until corrected. See the [budget calculation guide](https://github.com/JakeKen25/Privateer/blob/v0.9.9/guides/BUDGET_ESTIMATES.md) for the reference costs and unresolved calculations.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
