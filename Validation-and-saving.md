@@ -19,7 +19,6 @@ Keep RTW3 closed during the edit. If Privateer reports that source files changed
 
 Save As leaves the original folder unchanged. It creates a complete folder copy; it does not automatically register a new RTW3 slot or convert numbered filenames to a different slot. Keep companion files and the original slot numbering together when preparing a copy for in-game use.
 
-> **Screenshot to add:** Validation result and Save confirmation showing the retained backup location.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
