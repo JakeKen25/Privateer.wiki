@@ -18,7 +18,7 @@ Missing or invalid save fields disable the affected area. If Privateer asks for 
 
 **Reset changes** restores the dialog's original unlocks. Some game effects may still require refits or other conditions. Naval gun quality is controlled separately in Caliber Manager.
 
-> **Screenshot to add:** Technology Manager with striped rows, a selected radio button, its slider, and the individual technology checklist.
+<img width="1187" height="799" alt="image" src="https://github.com/user-attachments/assets/15ffa7b3-9ca6-49b7-b0b3-eee8c5442b1b" />
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
