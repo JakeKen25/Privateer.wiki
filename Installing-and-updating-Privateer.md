@@ -1,4 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9.1**, October 8, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 Privateer supports 64-bit Windows 10 and Windows 11. The packaged application includes its runtime, so you do not need to install Python separately.
 
