@@ -1,6 +1,6 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-**Version note:** Sliders and individual technology checkboxes are available in 0.9.8. Striped rows and selection radio buttons are development 0.9.8.1 additions.
+**Version note:** Sliders and individual technology checkboxes are available in 0.9.8. Striped rows and selection radio buttons are 0.9.9 additions.
 
 Each row represents a research area. Alternating row shading helps separate the areas, and the **radio button at the left** identifies the area you are managing.
 
