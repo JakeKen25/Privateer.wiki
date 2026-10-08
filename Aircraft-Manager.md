@@ -19,7 +19,7 @@ Statistics are game values rather than guaranteed real-world performance measure
 
 The status text and **Create**/**Close** buttons stay visible below the scrolling editor. **Create** adds a model without closing the window and refreshes the saved-source list. Change the model name before creating another aircraft. **Close** retains already-created models as unsaved changes; use **Save** or **Save As** in the main window to write them to disk. Uncreated form edits are discarded on Close.
 
-> **Screenshot to add:** Aircraft Manager showing aircraft type, campaign design year, equivalent-year slider, source model, and editable statistics.
+<img width="1286" height="1000" alt="image" src="https://github.com/user-attachments/assets/fdfa6f66-0003-485a-945e-a43f41c4f6d0" />
 
 If the save contains no aircraft models, the manager still opens. The empty list says **"No aircraft are detected in this save"**. Choose a type, adjust the statistics, and select **Create** to create the first model using built-in defaults; no saved source model is required. This is available in **0.9.9.1**. Creating a model does not create squadrons or unlock aviation technology. First-model creation still needs in-game validation, especially in campaigns before aviation is available.
 
