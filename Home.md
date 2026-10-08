@@ -2,9 +2,9 @@ Privateer is an unofficial Windows save editor for **Rule the Waves 3**. This wi
 
 **New user?** Begin with [Installing and updating Privateer](https://github.com/JakeKen25/Privateer/wiki/Installing-and-updating-Privateer), then follow [A first edit on a separate copy](https://github.com/JakeKen25/Privateer/wiki/A-first-edit-on-a-separate-copy).
 
-## Current release: Privateer 0.9.9
+## Current release: Privateer 0.9.9.1
 
-This wiki documents **Privateer 0.9.9**, the latest published release. [Download the Windows package](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.9).
+This wiki documents **Privateer 0.9.9.1**, the latest published release. [Download the Windows package](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.9.1).
 
 It includes dark mode, diplomacy actions and the compact relations matrix, improved technology selection, corrected ship and colony handling, first-aircraft creation, and the simplified economy interface. See [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status) for remaining limitations.
 
