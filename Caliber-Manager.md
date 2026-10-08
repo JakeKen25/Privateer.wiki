@@ -6,7 +6,7 @@ The **Current** column shows the original saved value for comparison. Scroll to 
 
 Choose **Reset changes** to restore the original selections, or **Apply** to stage the chosen qualities. Finish with Save or Save As.
 
-> **Screenshot to add:** Caliber Manager showing Current, Unavailable, and the quality choices.
+<img width="741" height="628" alt="image" src="https://github.com/user-attachments/assets/c9de1682-21c0-4432-8c49-7894d336f433" />
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
