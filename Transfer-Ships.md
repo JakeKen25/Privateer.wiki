@@ -38,7 +38,7 @@ Carriers and other ships with aircraft capacity are blocked because of linked ai
 
 Copying ships between separate saves and creating new hulls are not features of this window. **Ship Spawner (WIP)** remains a placeholder.
 
-> **Screenshot to add:** Transfer Ships with selected ships, original-builder details, and a staged destination.
+<img width="1127" height="776" alt="image" src="https://github.com/user-attachments/assets/2d57a665-e4ca-450f-9611-8d46a3497a61" />
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
