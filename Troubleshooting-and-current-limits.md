@@ -2,7 +2,7 @@
 
 ## Changes do not appear in the game
 
-Confirm that you chose Apply in the manager, then Save or Save As, and that RTW3 is loading the intended slot. A pending selection or staged destination alone does not write files.
+Confirm that you chose **Apply** in the manager (or **Create** in Aircraft Manager), then Save or Save As, and that RTW3 is loading the intended slot. A pending selection or staged destination alone does not write files.
 
 ## Browse opens the wrong location
 
