@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 **Development 0.9.8.1:** The matrix, status indicators, and relationship actions described here are not in published release 0.9.8, which edits ordinary tension only.
 
@@ -10,7 +10,7 @@ Every Relationship Manager window contains the same nation-by-nation overview. R
 
 The diagonal is a dash because a nation has no relationship with itself. Unreadable data appears as **Unknown**. Directional differences between AI nations remain visible instead of being averaged. The selected nation's editing rows also include a **Status** column, which can flag mixed or conflicting records.
 
-The matrix shows the current campaign loaded in Privateer, including changes already applied in memory. It does not preview pending entries. After applying a change, reopen the manager to see the updated matrix. Use the horizontal and vertical scrollbars when necessary.
+The matrix shows the current campaign loaded in Privateer, including changes already applied in memory. It does not preview pending entries. After applying a change, reopen the manager to see the updated matrix. The window opens at a compact size (up to 960 × 780 pixels), with tighter matrix cells and editing rows. Resize it or use the horizontal and vertical scrollbars when necessary; Apply and Cancel remain outside the scrolling area.
 
 > **Screenshot to add:** Relationship Manager with the full relations matrix, War and Allied indicators, and the action dropdown.
 
