@@ -1,6 +1,6 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-**Version note:** Transfers are available in 0.9.8. The corrected status labels on this page describe development 0.9.8.1.
+**Version note:** Transfers are available in 0.9.8. The corrected status labels on this page describe 0.9.9.
 
 This manager transfers existing hulls between nations **within the loaded campaign**. It preserves the ship's original building nation as part of its history.
 
