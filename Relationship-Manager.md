@@ -12,7 +12,7 @@ The diagonal is a dash because a nation has no relationship with itself. Unreada
 
 The matrix shows the current campaign loaded in Privateer, including changes already applied in memory. It does not preview pending entries. After applying a change, reopen the manager to see the updated matrix. The window opens at a compact size (up to 960 × 780 pixels), with tighter matrix cells and editing rows. Resize it or use the horizontal and vertical scrollbars when necessary; Apply and Cancel remain outside the scrolling area.
 
-> **Screenshot to add:** Relationship Manager with the full relations matrix, War and Allied indicators, and the action dropdown.
+<img width="967" height="817" alt="image" src="https://github.com/user-attachments/assets/b7cd3b0e-a9ec-4f76-8a4a-edcb0a699847" />
 
 ## Editing ordinary tension
 
