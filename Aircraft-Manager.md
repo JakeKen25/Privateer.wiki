@@ -1,5 +1,11 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
+## Development 0.9.9.1 (not yet published)
+
+The status text and **Create**/**Close** buttons stay visible below the scrolling editor. **Create** adds a model without closing the window and refreshes the saved-source list. Change the model name before creating another aircraft. **Close** retains models already created as unsaved changes; use **Save** or **Save As** in the main window to write them to disk. Uncreated form edits are discarded on Close.
+
+The instructions below describe the published **0.9.9** release, which uses Apply/Cancel.
+
 Aircraft Manager creates a new aircraft model for the selected nation. **In-game aircraft validation remains pending**, so use a separate campaign copy when testing a created model.
 
 1. Choose **Aircraft type**. This determines the role and which statistics are shown.
