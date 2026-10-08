@@ -33,7 +33,7 @@ If a save is needed to reproduce the issue, retain an unchanged copy and describ
 
 ## Unable to submit through GitHub?
 
-You can **message spudnik on the NWS forums** with your feature request, change suggestion, or bug report if you are unable to submit it through GitHub. Include the same details listed above so the request can be understood and investigated.
+You can email **[PrivateerEditor@gmail.com](mailto:PrivateerEditor@gmail.com)** with your feature request, change suggestion, or bug report if you are unable to submit it through GitHub. Include the same details listed above so the request can be understood and investigated.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
