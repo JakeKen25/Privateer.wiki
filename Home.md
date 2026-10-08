@@ -44,6 +44,10 @@ War/alliance and fortification validation have been accepted for the tested work
 
 Screenshots are being added. Existing screenshot callouts identify the view that belongs in each guide; the written steps can be followed without those images.
 
+## Feature requests, changes, and bug reports
+
+See [Feature requests and bug reports](https://github.com/JakeKen25/Privateer/wiki/Feature-requests-and-bug-reports) for how to submit a request through GitHub and what details to include. If you cannot submit through GitHub, you can **message spudnik on the NWS forums**.
+
 ## Project links
 
 - [Source and development](https://github.com/JakeKen25/Privateer)
