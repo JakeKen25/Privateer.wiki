@@ -6,7 +6,7 @@ Checked October 7, 2026.
 
 | Area | Published 0.9.8 | Development 0.9.8.1 |
 | --- | --- | --- |
-| Relationships | Ordinary tension editing | Alliance creation, treaty breaking, tension reset, supported player war and ceasefire, shared relations matrix and indicators |
+| Relationships | Ordinary tension editing | Alliance creation, treaty breaking, tension reset, supported player war and ceasefire, compact shared relations matrix and indicators |
 | Technology | Area sliders and individual unlock checkboxes | Adds striped rows and synchronized selection radio buttons |
 | Colonies | Broader home-area protection | Locks individual home provinces with saved Value at least 200; other possessions in a home area remain transferable |
 | Ship transfers | Transfers existing hulls and preserves original builder | Corrected status labels and museum-status handling |
