@@ -1,10 +1,10 @@
 Checked October 7, 2026.
 
-## Published release and development build
+## Current published release
 
-**0.9.8** is the latest published release. **0.9.8.1** is the current development build described by these guides. Publishing this wiki does not publish a new executable or promote development code to the stable release.
+**Privateer 0.9.9** is the current published release and the version documented by this wiki. [Download 0.9.9](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.9). The former 0.9.8.1 development changes are included in this release.
 
-| Area | Published 0.9.8 | Development 0.9.8.1 |
+| Area | Previous release 0.9.8 | Current release 0.9.9 |
 | --- | --- | --- |
 | Appearance | Light interface | Persistent Dark mode option in Settings |
 | Relationships | Ordinary tension editing | Alliance creation, treaty breaking, tension reset, supported player war and ceasefire, compact shared relations matrix and indicators |
