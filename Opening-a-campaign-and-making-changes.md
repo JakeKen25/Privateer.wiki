@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 6, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 **Close Rule the Waves 3 before editing a campaign.** Keep a known-good copy of the complete save folder.
 
