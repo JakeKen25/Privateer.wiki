@@ -13,7 +13,7 @@ Select **Save configuration** to finish setup. **Skip for now** postpones it, so
 
 Open **Settings** at the bottom right of the main window to change these preferences later. In Settings, **Apply** saves preferences immediately; **Cancel** leaves them unchanged. These preferences are separate from campaign edits.
 
-<img width="630" height="397" alt="image" src="https://github.com/user-attachments/assets/d57f947c-a0ef-496e-a5fc-9f43a4bf516f" />
+<img width="630" height="397" alt="image" src="https://github.com/user-attachments/assets/a4437eab-845e-4ab9-bcb5-b58c8d577738" />
 
 ## Dark mode
 
