@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 Aircraft Manager creates a new aircraft model for the selected nation. **In-game aircraft validation remains pending**, so use a separate campaign copy when testing a created model.
 
@@ -21,7 +21,7 @@ Closing the manager without Apply abandons the proposed model. If the action but
 
 > **Screenshot to add:** Aircraft Manager showing aircraft type, campaign design year, equivalent-year slider, source model, and editable statistics.
 
-If the save contains no aircraft models, the manager still opens. The empty list says **"No aircraft are detected in this save"**. Choose a type, adjust the statistics, and select **Apply** to create the first model using built-in defaults; no saved source model is required. This is available in development **0.9.8.1**. Creating a model does not create squadrons or unlock aviation technology. First-model creation still needs in-game validation, especially in campaigns before aviation is available.
+If the save contains no aircraft models, the manager still opens. The empty list says **"No aircraft are detected in this save"**. Choose a type, adjust the statistics, and select **Apply** to create the first model using built-in defaults; no saved source model is required. This is available in **0.9.9**. Creating a model does not create squadrons or unlock aviation technology. First-model creation still needs in-game validation, especially in campaigns before aviation is available.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
