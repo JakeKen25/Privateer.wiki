@@ -1,4 +1,4 @@
-> Documentation checked against development **0.9.8.1**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
 ## Changes do not appear in the game
 
@@ -30,7 +30,7 @@ Moving Equivalent year or changing Aircraft type reloads defaults. Make manual a
 
 ## Budget totals differ from RTW3
 
-The calculator uses unresolved formulas and built-in reference assumptions. The 10% balance range is not a guarantee of accuracy. Development 0.9.8.1 removes the bottom information panel and assumption editor; its default calculations are unchanged. Consult the budget calculation guide for the reference costs and current limitations.
+The calculator uses unresolved formulas and built-in reference assumptions. The 10% balance range is not a guarantee of accuracy. Privateer 0.9.9 removes the bottom information panel and assumption editor; its default calculations are unchanged. Consult the budget calculation guide for the reference costs and current limitations.
 
 ## Remaining feature limits
 
