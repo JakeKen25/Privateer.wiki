@@ -1,4 +1,4 @@
-Checked October 7, 2026.
+Checked October 8, 2026.
 
 ## Current published release
 
@@ -14,6 +14,10 @@ Checked October 7, 2026.
 | Aircraft | Model creation requires an existing saved model | Manager opens with empty model lists and can create the first model using built-in defaults; in-game validation pending |
 | Submarines | Read-only inventory | Menu label adds (WIP); remains read-only |
 | Budget | Numeric estimates and ±10% balance planning range | Removes bottom information panel and assumption editor; default calculations and ±10% range unchanged; calculations still under review |
+
+## Development 0.9.9.1 (not yet published)
+
+[Aircraft Manager](https://github.com/JakeKen25/Privateer/wiki/Aircraft-Manager) keeps its status text and bottom buttons visible while the editor scrolls. **Create** replaces Apply and leaves the window open for repeated creation; **Close** replaces Cancel. Created models remain staged until Save or Save As in the main window. These changes are in `develop` and the local 0.9.9.1 build; the published release remains 0.9.9.
 
 ## Validation status
 
