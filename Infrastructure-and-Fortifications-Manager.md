@@ -29,7 +29,7 @@ New installations are built instantly. Privateer does not deduct construction fu
 
 Construction, retired, and unrecognized entries remain read-only. Removing installations is not supported. **Reset changes** restores the window's original values; **Cancel** discards its pending edits.
 
-> **Screenshot to add:** Infrastructure and Fortifications Manager with the installation roster and Add installation form.
+<img width="1087" height="758" alt="image" src="https://github.com/user-attachments/assets/c8fcc291-0318-4477-a3ac-42ff4e16b0dd" />
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
