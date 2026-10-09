@@ -1,4 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+Open this manager by right-clicking a nation in the main window and choosing **Economy and Unrest Manager**.
 
 This manager edits **Funds**, **Base resources**, and **Unrest level**, and displays an estimated budget breakdown.
 
@@ -23,11 +23,9 @@ The final monthly balance includes a central estimate and a range equal to **plu
 
 This range is a planning allowance, not a measured confidence interval or a guarantee that the game's result will fall within it. It does not add 10% to each expense.
 
-## Current interface
+## Editable values
 
-Privateer **0.9.9** removes the bottom information panel and **Estimate assumptions…** button and dialog. The built-in default calculations, estimated/provisional labels, and ±10% monthly-balance range are unchanged. The older **0.9.8** release retains the older controls.
-
-Only Funds, Base resources, and Unrest level are editable campaign values in this manager. Invalid input displays an error until corrected. See the [budget calculation guide](https://github.com/JakeKen25/Privateer/blob/v0.9.9/guides/BUDGET_ESTIMATES.md) for the reference costs and unresolved calculations.
+Only Funds, Base resources, and Unrest level are editable campaign values in this manager. Invalid input displays an error until corrected.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
