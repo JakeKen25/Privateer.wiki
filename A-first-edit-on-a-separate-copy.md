@@ -1,5 +1,3 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
 1. Close RTW3, open a campaign in Privateer, and Validate.
 2. Right-click the intended nation and open **Economy and Unrest Manager**.
 3. Adjust Funds by a small amount and check the projected value.
