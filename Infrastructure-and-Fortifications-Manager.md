@@ -1,6 +1,6 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+Open this manager by right-clicking a nation in the main window and choosing **Infrastructure and Fortifications Manager**.
 
-Use this manager to change dockyard size and add or edit supported installations. Fortification-manager in-game validation has been completed for the tested workflows.
+Use this manager to change dockyard size and add or edit supported installations.
 
 ## Dockyard size
 
