@@ -1,18 +1,19 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-## Development 0.9.9.2 — construction testing
+## Development 0.9.9.3 — submarine spawning
 
-The local/development build adds **Create** using an existing construction template from the same nation. The published **0.9.9.1** release remains read-only as described below.
+The local/development build adds **Spawn** for completed submarines. It replaces the earlier construction-only implementation. Published **0.9.9.1** remains read-only as described below.
 
-1. Choose a **Construction template** of the desired type.
-2. Enter a unique **New name** and choose **Create**. The new boat appears under construction; the manager stays open for additional creations.
-3. Choose **Close**, then **Save** or **Save As** in the main window. Close retains created boats as unsaved changes.
+1. Choose a **Submarine template** from the selected nation's **in-service boats only**. Construction and historical records are excluded.
+2. Enter a unique **New name** and select a **Spawn location** from locations already used by this nation's in-service submarines.
+3. Choose **Spawn**. The new boat appears in service immediately, with zero remaining construction time and the current campaign year as its build year. The window stays open.
+4. Choose **Close**, then **Save** or **Save As** in the main window to write the spawned boats.
 
-The new boat inherits the template's saved stats and **remaining** build time. This does not calculate a fresh full construction duration: use a newly ordered template for initial testing. If no construction template exists, order the desired type in RTW3, save, and reload Privateer. Operational, sunk, historical, and halted boats cannot serve as construction templates.
+The template supplies the type and saved stats. Spawning does not queue construction or directly charge construction costs. At least one suitable in-service template and service location are required; empty-roster spawning is not available.
 
-Game6 and the supplied construction screenshot identify **0 = SS (Submarine), 1 = SSM (Minelaying), 2 = SSC (Coastal), 3 = SSL (Long range), 4 = SSG (Missile)**. Both observed Accuracy values occur on minelayers; that field does not select the type.
+Identified types: **0 = SS (Submarine), 1 = SSM (Minelaying), 2 = SSC (Coastal), 3 = SSL (Long range), 4 = SSG (Missile)**.
 
-**In-game validation is pending.** Test loading, a turn of construction progress and charging, completion, and a subsequent ordinary submarine order in RTW3 on a campaign copy. Availability/Accuracy semantics, full build-time formulas, and the inferred naming-counter update still need confirmation. The manager retains its **(WIP)** label. Editing, transfer, deletion, and instant commissioning remain unavailable.
+**In-game validation remains pending:** check loading, readiness/deployment, maintenance, turn progression and a subsequent ordinary submarine order for naming continuity. Availability/Accuracy semantics and naming-counter behavior remain unresolved. The menu retains **(WIP)**; editing, transfer and deletion remain unavailable.
 
 ## Published 0.9.9.1 inventory
 
