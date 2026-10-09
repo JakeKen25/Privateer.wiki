@@ -1,5 +1,21 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
+## Development 0.9.9.2 — construction testing
+
+The local/development build adds **Create** using an existing construction template from the same nation. The published **0.9.9.1** release remains read-only as described below.
+
+1. Choose a **Construction template** of the desired type.
+2. Enter a unique **New name** and choose **Create**. The new boat appears under construction; the manager stays open for additional creations.
+3. Choose **Close**, then **Save** or **Save As** in the main window. Close retains created boats as unsaved changes.
+
+The new boat inherits the template's saved stats and **remaining** build time. This does not calculate a fresh full construction duration: use a newly ordered template for initial testing. If no construction template exists, order the desired type in RTW3, save, and reload Privateer. Operational, sunk, historical, and halted boats cannot serve as construction templates.
+
+Game6 and the supplied construction screenshot identify **0 = SS (Submarine), 1 = SSM (Minelaying), 2 = SSC (Coastal), 3 = SSL (Long range), 4 = SSG (Missile)**. Both observed Accuracy values occur on minelayers; that field does not select the type.
+
+**In-game validation is pending.** Test loading, a turn of construction progress and charging, completion, and a subsequent ordinary submarine order in RTW3 on a campaign copy. Availability/Accuracy semantics, full build-time formulas, and the inferred naming-counter update still need confirmation. The manager retains its **(WIP)** label. Editing, transfer, deletion, and instant commissioning remain unavailable.
+
+## Published 0.9.9.1 inventory
+
 Submarine Manager provides a **read-only inventory** of the selected nation's submarine records, including construction and historical entries. Viewing records does not change the campaign and requires no save.
 
 1. Use **Search** to find a name or other saved value.
