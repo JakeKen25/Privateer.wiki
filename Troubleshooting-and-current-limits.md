@@ -1,5 +1,3 @@
-> Documentation checked against **0.9.9.1**, October 8, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
 ## Changes do not appear in the game
 
 Confirm that you chose **Apply** in the manager (or **Create** in Aircraft Manager), then Save or Save As, and that RTW3 is loading the intended slot. A pending selection or staged destination alone does not write files.
@@ -30,13 +28,17 @@ Moving Equivalent year or changing Aircraft type reloads defaults. Make manual a
 
 ## Budget totals differ from RTW3
 
-The calculator uses unresolved formulas and built-in reference assumptions. The 10% balance range is not a guarantee of accuracy. Privateer 0.9.9 removes the bottom information panel and assumption editor; its default calculations are unchanged. Consult the budget calculation guide for the reference costs and current limitations.
+The calculator provides estimates. Its ±10% monthly-balance range is a planning allowance, not a guarantee of accuracy. Use the in-game budget display for actual costs and income.
+
+## Submarine changes disappeared
+
+Spawn, Rename, Delete and Repair remain pending until you choose **Apply**. Cancel, Escape or closing the manager discards those pending changes. After Apply, use Save or Save As in the main window.
 
 ## Remaining feature limits
 
 - Aircraft creation is available, with in-game validation still pending.
 - The budget calculator remains an estimate while its base calculations are reviewed.
-- Submarine Manager is read-only.
+- Submarine Manager supports spawning, renaming, deletion and repair. New submarines use fixed statistics, without scaling to campaign technology or year; transfers are unavailable.
 - Ship Spawner remains a placeholder; cross-save ship copying is not a manager feature.
 - Carrier and air-group transfers remain blocked.
 - AI-only war editing and multi-opponent ceasefires are unavailable. War-budget adjustments are outside the relationship actions' scope.
