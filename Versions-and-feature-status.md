@@ -15,9 +15,9 @@ Checked October 8, 2026.
 | Submarines | Read-only inventory | Menu label adds (WIP); remains read-only |
 | Budget | Numeric estimates and ±10% balance planning range | Removes bottom information panel and assumption editor; default calculations and ±10% range unchanged; calculations still under review |
 
-## Development 0.9.9.6 (not yet published)
+## Development 0.9.9.7 (not yet published)
 
-Submarine Type selects built-in references from completed Game6 boats S-120 through S-125. Spawning no longer requires submarines in the destination save or Game6 at runtime. Supports empty/missing rosters, editable Privateer X names, and destination home/service locations. The single minelayer entry uses Accuracy=0; the extra variant was removed. Stats retain the Game6 reference values without technology/year scaling. 26 targeted tests and an empty-destination GUI check passed; in-game validation remains pending. See [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager).
+Submarine changes now remain pending until Apply; Cancel discards them. Right-click actions add Rename, Delete, and Repair (Availability=135). Submarine Type selects built-in references from completed Game6 boats S-120 through S-125. Spawning no longer requires submarines in the destination save or Game6 at runtime. Supports empty/missing rosters, editable Privateer X names, and destination home/service locations. The single minelayer entry uses Accuracy=0; the extra variant was removed. Stats retain the Game6 reference values without technology/year scaling. 30 targeted tests and an empty-destination GUI check passed; in-game validation remains pending. See [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager).
 
 ## Validation status
 
