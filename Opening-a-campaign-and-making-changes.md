@@ -1,10 +1,8 @@
-> Documentation checked against **0.9.9.1**, October 8, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
 **Close Rule the Waves 3 before editing a campaign.** Keep a known-good copy of the complete save folder.
 
 1. Choose **Browse** in Privateer's main window.
 2. Select an individual save-slot folder, such as `Game3`. Unlike the path in Settings, this must be the complete slot folder rather than its parent `Save` folder or an individual file.
-3. Check the loaded path and **Player Nation** label. RTW3 stores the player as **Nation0**.
+3. Check the loaded path and **Player Nation** label.
 4. Choose **Validate** and review the result before editing.
 5. Right-click the nation you want to manage and choose the appropriate manager.
 
@@ -23,6 +21,8 @@ Changes pass through these steps:
 3. **Save or Save As:** write the applied changes to disk from the main window.
 
 **Cancel** discards the current dialog's pending edits. Where available, **Reset changes** restores the state from when that manager opened. Neither is an undo button for edits already saved to disk.
+
+In Submarine Manager, **Spawn**, **Rename**, **Delete** and **Repair** prepare pending changes. Choose **Apply** to accept them; **Cancel**, Escape or closing the window discards them.
 
 In Aircraft Manager, **Close** discards uncreated form edits but retains models already added with **Create**. Save or Save As is still required to write those models to disk.
 
