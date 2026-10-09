@@ -1,5 +1,3 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
 ## Validate
 
 **Validate** checks the loaded campaign's supported structure and references, including fleet and design links. Read any reported errors before saving. Passing validation checks file consistency; it does not guarantee that every edited scenario will behave as intended in RTW3.
