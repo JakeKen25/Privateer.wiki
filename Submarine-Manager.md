@@ -1,21 +1,17 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-## Development 0.9.9.4 — submarine spawning
+## Development 0.9.9.5 — reference-based spawning
 
-The local/development build adds **Spawn** for completed submarines. It replaces the earlier construction-only implementation. Published **0.9.9.1** remains read-only as described below.
+Choose **Submarine Type** to spawn a completed boat using built-in references from Game6's completed S-120 through S-125. **The destination save does not need any existing submarines, and Game6 is not required at runtime.**
 
-1. Choose a **Submarine template** from the selected nation's **in-service boats only**. Construction and historical records are excluded.
-2. The **New name** defaults to **Privateer X**, using the first unused positive number in this nation’s submarine roster (including historical boats). It advances after each successful spawn and remains editable. Review the name and select a **Spawn location** from locations already used by this nation's in-service submarines.
-3. Choose **Spawn**. The new boat appears in service immediately, with zero remaining construction time and the current campaign year as its build year. The window stays open.
-4. Choose **Close**, then **Save** or **Save As** in the main window to write the spawned boats.
+1. Choose SSC Coastal, SS Submarine, SSM Minelaying, SSL Long range, or SSG Missile. Both minelayer references are available separately, labeled S-122 and S-123, because their saved Accuracy values differ.
+2. Review the editable **Privateer X** name, which uses the first unused positive number in the nation's roster and advances after each spawn.
+3. Select a **Spawn location**: the nation's saved home area or an existing submarine service location.
+4. Select **Spawn**. The boat appears in service immediately with zero build time and the destination campaign's year. Close retains unsaved boats; use **Save** or **Save As** in the main window.
 
-The template supplies the type and saved stats. Spawning does not queue construction or directly charge construction costs. At least one suitable in-service template and service location are required; empty-roster spawning is not available.
+The built-in references retain Game6 Availability=135 and their recorded Accuracy (1 for S-122 and S-125; 0 for the others). Stats are not scaled to destination technology or year. No US name, ownership or location is copied. Empty and missing rosters are supported when destination metadata is valid.
 
-Game6’s completed **S-120 through S-125** are now eligible in-service templates, covering all five types and both observed minelayer stat variants.
-
-Identified types: **0 = SS (Submarine), 1 = SSM (Minelaying), 2 = SSC (Coastal), 3 = SSL (Long range), 4 = SSG (Missile)**.
-
-**In-game validation remains pending:** check loading, readiness/deployment, maintenance, turn progression and a subsequent ordinary submarine order for naming continuity. Availability/Accuracy semantics and naming-counter behavior remain unresolved. The menu retains **(WIP)**; editing, transfer and deletion remain unavailable.
+28 targeted tests and an empty-destination GUI check passed. **In-game validation is pending**, including deployment, maintenance, turn progression, naming continuity and use across eras. Availability/Accuracy semantics remain unresolved. The menu retains (WIP).
 
 ## Published 0.9.9.1 inventory
 
