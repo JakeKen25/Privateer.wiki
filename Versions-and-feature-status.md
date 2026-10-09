@@ -15,9 +15,9 @@ Checked October 8, 2026.
 | Submarines | Read-only inventory | Menu label adds (WIP); remains read-only |
 | Budget | Numeric estimates and ±10% balance planning range | Removes bottom information panel and assumption editor; default calculations and ±10% range unchanged; calculations still under review |
 
-## Development 0.9.9.2 (not yet published)
+## Development 0.9.9.3 (not yet published)
 
-Submarine Manager now identifies all five types and can create boats under construction from an existing same-nation construction template. Choose a template, enter a unique name, and select Create; Save or Save As writes the staged boats. The copy inherits remaining build time and saved stats. Empty-roster creation and other submarine edits are unavailable. The local build passed 23 targeted tests and an in-memory Game6/GUI check; in-game loading, progress, costs, completion, and naming-counter behavior still need validation. See [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager).
+Submarine Manager spawns completed boats using **in-service templates only**, with a unique name and an existing same-nation submarine location. Spawned boats have zero remaining build time and the current campaign build year. Save or Save As writes changes. This supersedes the construction-only implementation; no construction templates are offered. All five types are identified. 24 targeted tests and an in-memory Game6/GUI check passed. In-game service, maintenance, turn progression and naming continuity still need validation. See [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager).
 
 ## Validation status
 
