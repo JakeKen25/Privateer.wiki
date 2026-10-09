@@ -2,15 +2,15 @@ Privateer is an unofficial Windows save editor for **Rule the Waves 3**. This wi
 
 **New user?** Begin with [Installing and updating Privateer](https://github.com/JakeKen25/Privateer/wiki/Installing-and-updating-Privateer), then follow [A first edit on a separate copy](https://github.com/JakeKen25/Privateer/wiki/A-first-edit-on-a-separate-copy).
 
-## Current release: Privateer 0.9.9.1
+## Current release: Privateer 0.9.10
 
-This wiki documents **Privateer 0.9.9.1**, the latest published release. [Download the Windows package](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.9.1).
+This wiki documents **Privateer 0.9.10**, the latest published release. [Download the Windows package](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.10).
 
-It includes dark mode, diplomacy actions and the compact relations matrix, improved technology selection, corrected ship and colony handling, first-aircraft creation, and the simplified economy interface. See [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status) for remaining limitations.
+It includes submarine spawning, renaming, deletion and repair, dark mode, diplomacy actions and the compact relations matrix, improved technology selection, corrected ship and colony handling, first-aircraft creation, and the simplified economy interface. See [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status) for remaining limitations.
 
 ## Before editing
 
-Close RTW3 and keep a known-good copy of the complete campaign folder. Apply changes inside a manager, then use Save or Save As in the main window. For experiments, begin with a separate copy. Validation checks file consistency; it does not guarantee every scenario will behave as intended in-game.
+Close RTW3 and keep a known-good copy of the complete campaign folder. Apply changes inside a manager (or use Create in Aircraft Manager), then use Save or Save As in the main window. For experiments, begin with a separate copy. Validation checks file consistency; it does not guarantee every scenario will behave as intended in-game.
 
 ## Start here
 
@@ -38,11 +38,9 @@ Close RTW3 and keep a known-good copy of the complete campaign folder. Apply cha
 - [A first edit on a separate copy](https://github.com/JakeKen25/Privateer/wiki/A-first-edit-on-a-separate-copy)
 - [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
 
-## Current testing and limits
+## Current limits
 
-War/alliance and fortification validation have been accepted for the tested workflows. **Aircraft validation remains pending.** The **budget calculator remains an estimate**, including its chosen ±10% monthly-balance planning range. Submarine management is read-only and Ship Spawner is a placeholder.
-
-Screenshots are being added. Existing screenshot callouts identify the view that belongs in each guide; the written steps can be followed without those images.
+Aircraft creation still needs further in-game validation. The budget calculator shows estimates, including a ±10% monthly-balance planning range; actual results may fall outside that range. Submarine statistics use fixed built-in values. Ship Spawner remains a placeholder.
 
 ## Feature requests, changes, and bug reports
 
@@ -57,6 +55,3 @@ See [Feature requests and bug reports](https://github.com/JakeKen25/Privateer/wi
 Privateer is not affiliated with the developers or publisher of Rule the Waves 3. The core software was developed using ChatGPT Codex with human research, testing, and design direction.
 
 
-## Keeping the wiki current
-
-All Privateer changes must be reflected in the wiki as part of the same task. Update affected instructions, limitations, validation status, version notes, and screenshots or screenshot callouts before considering the change complete. Keep published-release behavior distinct from development-only features.
