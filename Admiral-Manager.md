@@ -1,6 +1,6 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+Open this manager by right-clicking your player nation in the main window and choosing **Admiral Manager**.
 
-This manager is available only for the player nation, **Nation0**. Change **Admiral name** and **Prestige**, choose **Apply**, then save from the main window.
+This manager is available only for the player nation. Change **Admiral name** and **Prestige**, choose **Apply**, then save from the main window.
 
 It edits the player admiral rather than the full roster of naval officers.
 
