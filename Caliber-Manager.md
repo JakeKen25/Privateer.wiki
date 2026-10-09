@@ -1,4 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+Open this manager by right-clicking a nation in the main window and choosing **Caliber Manager**.
 
 Choose one radio button for each gun caliber you want to change. Quality runs from **-3 through +2**; higher numbers represent better quality. **Unavailable** disables that caliber, while choosing a numeric quality makes it available.
 
