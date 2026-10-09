@@ -1,17 +1,21 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-## Development 0.9.9.6 — reference-based spawning
+## Development 0.9.9.7 — reference-based spawning
 
 Choose **Submarine Type** to spawn a completed boat using built-in references from Game6's completed S-120 through S-125. **The destination save does not need any existing submarines, and Game6 is not required at runtime.**
 
 1. Choose SSC Coastal, SS Submarine, SSM Minelaying, SSL Long range, or SSG Missile. There is one minelayer entry, using the S-123 reference with Accuracy=0.
 2. Review the editable **Privateer X** name, which uses the first unused positive number in the nation's roster and advances after each spawn.
 3. Select a **Spawn location**: the nation's saved home area or an existing submarine service location.
-4. Select **Spawn**. The boat appears in service immediately with zero build time and the destination campaign's year. Close retains unsaved boats; use **Save** or **Save As** in the main window.
+4. Select **Spawn**. The boat appears in service immediately with zero build time and the destination campaign's year. Spawns remain pending in this window. Choose **Apply** to accept them, then **Save** or **Save As** in the main window to write them. **Cancel**, Escape, or closing the window discards all pending submarine changes.
 
 The built-in references retain Game6 Availability=135 and their recorded Accuracy (1 for S-125; 0 for the other selectable types). Stats are not scaled to destination technology or year. No US name, ownership or location is copied. Empty and missing rosters are supported when destination metadata is valid.
 
-26 targeted tests and an empty-destination GUI check passed. **In-game validation is pending**, including deployment, maintenance, turn progression, naming continuity and use across eras. Availability/Accuracy semantics remain unresolved. The menu retains (WIP).
+30 targeted tests and an empty-destination GUI check passed. **In-game validation is pending**, including deployment, maintenance, turn progression, naming continuity and use across eras. Availability/Accuracy semantics remain unresolved. The menu retains (WIP).
+
+### Right-click actions
+
+Right-click a submarine row to select it, then choose **Rename**, **Delete**, or **Repair**. Rename requires a unique name. Delete removes the record and updates the roster count; it remains reversible with Cancel until applied. Repair sets **Availability to 135** and changes no other fields or lifecycle state. All three actions remain pending until **Apply**, alongside any spawned boats.
 
 ## Published 0.9.9.1 inventory
 
