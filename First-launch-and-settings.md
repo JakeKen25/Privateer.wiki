@@ -1,5 +1,3 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
 **First Run Configuration** appears before initial setup is complete. Confirm the following locations and backup options.
 
 - **Rule the Waves 3 location:** the game installation folder containing `Data`. A typical Steam location is `C:\Program Files (x86)\Steam\steamapps\common\Rule the Waves 3`.
@@ -17,7 +15,7 @@ Open **Settings** at the bottom right of the main window to change these prefere
 
 ## Dark mode
 
-In **0.9.9**, enable **Dark mode** in Settings and choose **Apply**. The theme changes immediately and is remembered on the next launch. Clear the checkbox and Apply to return to light mode, the default. Cancel leaves the theme unchanged.
+Enable **Dark mode** in Settings and choose **Apply**. The theme changes immediately and is remembered on the next launch. Clear the checkbox and Apply to return to light mode, the default. Cancel leaves the theme unchanged.
 
 The main window, managers, text areas, menus, and striped tables use the selected theme. Windows-owned file pickers, message dialogs, and title bars may follow the Windows theme instead. This preference does not change game saves.
 
