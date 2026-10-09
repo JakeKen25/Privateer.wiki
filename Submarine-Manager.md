@@ -1,15 +1,17 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-## Development 0.9.9.3 — submarine spawning
+## Development 0.9.9.4 — submarine spawning
 
 The local/development build adds **Spawn** for completed submarines. It replaces the earlier construction-only implementation. Published **0.9.9.1** remains read-only as described below.
 
 1. Choose a **Submarine template** from the selected nation's **in-service boats only**. Construction and historical records are excluded.
-2. Enter a unique **New name** and select a **Spawn location** from locations already used by this nation's in-service submarines.
+2. The **New name** defaults to **Privateer X**, using the first unused positive number in this nation’s submarine roster (including historical boats). It advances after each successful spawn and remains editable. Review the name and select a **Spawn location** from locations already used by this nation's in-service submarines.
 3. Choose **Spawn**. The new boat appears in service immediately, with zero remaining construction time and the current campaign year as its build year. The window stays open.
 4. Choose **Close**, then **Save** or **Save As** in the main window to write the spawned boats.
 
 The template supplies the type and saved stats. Spawning does not queue construction or directly charge construction costs. At least one suitable in-service template and service location are required; empty-roster spawning is not available.
+
+Game6’s completed **S-120 through S-125** are now eligible in-service templates, covering all five types and both observed minelayer stat variants.
 
 Identified types: **0 = SS (Submarine), 1 = SSM (Minelaying), 2 = SSC (Coastal), 3 = SSL (Long range), 4 = SSG (Missile)**.
 
