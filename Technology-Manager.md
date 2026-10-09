@@ -1,6 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
-**Version note:** Sliders and individual technology checkboxes are available in 0.9.8. Striped rows and selection radio buttons are 0.9.9 additions.
+Open this manager by right-clicking a nation in the main window and choosing **Technology Manager**.
 
 Each row represents a research area. Alternating row shading helps separate the areas, and the **radio button at the left** identifies the area you are managing.
 
