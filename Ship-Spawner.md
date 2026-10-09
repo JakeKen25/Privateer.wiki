@@ -1,4 +1,4 @@
-**Available in local version 0.9.10.1.** The published 0.9.10 download still has a Ship Spawner placeholder.
+**Available in local version 0.9.10.2.** The published 0.9.10 download still has a Ship Spawner placeholder.
 
 Ship Spawner copies ships from a different campaign into the nation you select. It leaves the source campaign unchanged.
 
@@ -22,15 +22,17 @@ Ship Spawner copies ships from a different campaign into the nation you select. 
 
 ## What the copy keeps and changes
 
-Copies keep the original builder, class, equipment, crew, history, build year, damage, fleet status, and construction progress. Equipment is not scaled to the destination's technology or date. A ship under construction remains under construction and may incur construction costs in-game.
+Copies use the receiving nation as their builder. They keep the class, equipment, crew, history, build year, damage, fleet status, and construction progress. Equipment is not scaled to the destination's technology or date. A ship under construction remains under construction and may incur construction costs in-game.
 
 Each copy receives a new identity and the required design data. It appears in the receiving nation's home area, without a commander or movement orders. Its original name is retained unless already used by that nation's roster; duplicates receive a suffix such as **(copy 2)**.
+
+Existing history text is retained. Ordinary transfers within a save still preserve the original builder.
 
 The operation does not directly change funds, technology, or the campaign date. It does not copy officers or fleet divisions.
 
 ## Current limits
 
-Carriers and other ships with aircraft capacity cannot be copied. Sunk, scrapped, museum, and other historical ships are unavailable. The original builder must have an unambiguous matching nation in the destination campaign. Unsupported save formats or missing dependencies produce an error without applying part of the batch.
+Carriers and other ships with aircraft capacity cannot be copied. Sunk, scrapped, museum, and other historical ships are unavailable. Unsupported save formats or missing dependencies produce an error without applying part of the batch.
 
 Keep a backup and check the result in RTW3 before continuing your campaign, particularly when copying later equipment into an earlier era.
 
