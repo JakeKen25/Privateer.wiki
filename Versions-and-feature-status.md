@@ -15,9 +15,9 @@ Checked October 8, 2026.
 | Submarines | Read-only inventory | Menu label adds (WIP); remains read-only |
 | Budget | Numeric estimates and ±10% balance planning range | Removes bottom information panel and assumption editor; default calculations and ±10% range unchanged; calculations still under review |
 
-## Development 0.9.9.4 (not yet published)
+## Development 0.9.9.5 (not yet published)
 
-Submarine Manager spawns completed boats using **in-service templates only**, with an editable automatic Privateer X name (first unused positive number, refreshed after spawning) and an existing same-nation submarine location. Spawned boats have zero remaining build time and the current campaign build year. Save or Save As writes changes. This supersedes the construction-only implementation; no construction templates are offered. All five types are identified. 25 targeted tests and an in-memory Game6/GUI check passed. In-game service, maintenance, turn progression and naming continuity still need validation. See [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager).
+Submarine Type selects built-in references from completed Game6 boats S-120 through S-125. Spawning no longer requires submarines in the destination save or Game6 at runtime. Supports empty/missing rosters, editable Privateer X names, and destination home/service locations. Stats retain the Game6 reference values without technology/year scaling. 28 targeted tests and an empty-destination GUI check passed; in-game validation remains pending. See [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager).
 
 ## Validation status
 
