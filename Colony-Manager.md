@@ -1,6 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
-**Privateer 0.9.9:** The home-province Value rule described here replaces the broader home-area lock used in 0.9.8.
+Open this manager by right-clicking a nation in the main window and choosing **Colony Manager**.
 
 Colony Manager lists the loaded campaign's possessions, their named map areas, current owners, transfer status, and saved **Value**, **Oil**, and **Base** information.
 
