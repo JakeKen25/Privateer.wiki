@@ -1,17 +1,17 @@
 > Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
 
-## Development 0.9.9.5 — reference-based spawning
+## Development 0.9.9.6 — reference-based spawning
 
 Choose **Submarine Type** to spawn a completed boat using built-in references from Game6's completed S-120 through S-125. **The destination save does not need any existing submarines, and Game6 is not required at runtime.**
 
-1. Choose SSC Coastal, SS Submarine, SSM Minelaying, SSL Long range, or SSG Missile. Both minelayer references are available separately, labeled S-122 and S-123, because their saved Accuracy values differ.
+1. Choose SSC Coastal, SS Submarine, SSM Minelaying, SSL Long range, or SSG Missile. There is one minelayer entry, using the S-123 reference with Accuracy=0.
 2. Review the editable **Privateer X** name, which uses the first unused positive number in the nation's roster and advances after each spawn.
 3. Select a **Spawn location**: the nation's saved home area or an existing submarine service location.
 4. Select **Spawn**. The boat appears in service immediately with zero build time and the destination campaign's year. Close retains unsaved boats; use **Save** or **Save As** in the main window.
 
-The built-in references retain Game6 Availability=135 and their recorded Accuracy (1 for S-122 and S-125; 0 for the others). Stats are not scaled to destination technology or year. No US name, ownership or location is copied. Empty and missing rosters are supported when destination metadata is valid.
+The built-in references retain Game6 Availability=135 and their recorded Accuracy (1 for S-125; 0 for the other selectable types). Stats are not scaled to destination technology or year. No US name, ownership or location is copied. Empty and missing rosters are supported when destination metadata is valid.
 
-28 targeted tests and an empty-destination GUI check passed. **In-game validation is pending**, including deployment, maintenance, turn progression, naming continuity and use across eras. Availability/Accuracy semantics remain unresolved. The menu retains (WIP).
+26 targeted tests and an empty-destination GUI check passed. **In-game validation is pending**, including deployment, maintenance, turn progression, naming continuity and use across eras. Availability/Accuracy semantics remain unresolved. The menu retains (WIP).
 
 ## Published 0.9.9.1 inventory
 
