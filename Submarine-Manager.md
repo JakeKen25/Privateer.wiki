@@ -1,41 +1,38 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
+Use Submarine Manager to view, spawn, rename, delete, and repair the selected nation's submarines. Right-click the nation in the main window and choose **Submarine Manager**.
 
-## Development 0.9.9.7 — reference-based spawning
+## Find a submarine
 
-Choose **Submarine Type** to spawn a completed boat using built-in references from Game6's completed S-120 through S-125. **The destination save does not need any existing submarines, and Game6 is not required at runtime.**
+Use **Search** and the state filter to narrow the roster. Choose **All** and clear Search to show everything. Click a column heading to sort, and use the horizontal scrollbar to see additional columns. Select a row to inspect its saved details.
 
-1. Choose SSC Coastal, SS Submarine, SSM Minelaying, SSL Long range, or SSG Missile. There is one minelayer entry, using the S-123 reference with Accuracy=0.
-2. Review the editable **Privateer X** name, which uses the first unused positive number in the nation's roster and advances after each spawn.
-3. Select a **Spawn location**: the nation's saved home area or an existing submarine service location.
-4. Select **Spawn**. The boat appears in service immediately with zero build time and the destination campaign's year. Spawns remain pending in this window. Choose **Apply** to accept them, then **Save** or **Save As** in the main window to write them. **Cancel**, Escape, or closing the window discards all pending submarine changes.
+The **Save slot** column is the boat's position in the roster, not the campaign's Game folder number. **In service** identifies a completed boat; it does not guarantee deployment or readiness.
 
-The built-in references retain Game6 Availability=135 and their recorded Accuracy (1 for S-125; 0 for the other selectable types). Stats are not scaled to destination technology or year. No US name, ownership or location is copied. Empty and missing rosters are supported when destination metadata is valid.
+## Spawn a submarine
 
-30 targeted tests and an empty-destination GUI check passed. **In-game validation is pending**, including deployment, maintenance, turn progression, naming continuity and use across eras. Availability/Accuracy semantics remain unresolved. The menu retains (WIP).
+1. Choose **Submarine Type**: SSC Coastal, SS Submarine, SSM Minelaying, SSL Long range, or SSG Missile.
+2. Review **New name**. It defaults to the first unused **Privateer X** number in this nation's roster. You can enter another unique name.
+3. Choose **Spawn location** from the nation's home area or an existing submarine service location.
+4. Select **Spawn** to add a completed boat to the pending list. Repeat to add more boats; the suggested name advances automatically.
+5. Choose **Apply**, then **Save** or **Save As** in the main window.
 
-### Right-click actions
+Existing submarines are not required. The application includes the reference data, so no separate reference save is needed. New boats have no remaining construction time and use the current campaign year as their build year. Their reference stats are fixed and are not scaled to the destination's technology or year. Spawning does not directly deduct construction funds.
 
-Right-click a submarine row to select it, then choose **Rename**, **Delete**, or **Repair**. Rename requires a unique name. Delete removes the record and updates the roster count; it remains reversible with Cancel until applied. Repair sets **Availability to 135** and changes no other fields or lifecycle state. All three actions remain pending until **Apply**, alongside any spawned boats.
+## Rename, delete, or repair
 
-## Published 0.9.9.1 inventory
+Right-click a row to select that submarine and choose an action:
 
-Submarine Manager provides a **read-only inventory** of the selected nation's submarine records, including construction and historical entries. Viewing records does not change the campaign and requires no save.
+| Action | Result |
+| --- | --- |
+| **Rename** | Enter a unique, nonblank name. |
+| **Delete** | Remove the selected submarine from the roster. |
+| **Repair** | Set Availability to **135**, leaving all other fields unchanged. This does not restore a sunk or historical boat to service. |
 
-1. Use **Search** to find a name or other saved value.
-2. Choose a state filter such as **In service**, **Under construction**, **Construction halted**, **Historical / sunk**, or **Unknown**. Choose All and clear Search to restore the full list.
-3. Click a column heading to sort. Use the horizontal scrollbar for additional location and raw-value columns.
-4. Select a row to inspect its exact saved fields below the table.
-5. Choose **Close** when finished.
+## Apply or cancel
 
-**Save slot** in this roster means the record's position in that nation's submarine list. It is not the campaign's Game folder number or a permanent submarine ID. Repeated names remain separate records, and missing locations remain blank.
+**All submarine changes remain pending until Apply**, including spawning and right-click actions. **Apply** accepts the pending changes and closes the manager. You must then use **Save** or **Save As** in the main window to write them to disk.
 
-**In service** does not establish deployment or readiness. Type 3 is identified as Long range from a verified example; other types retain their number and an unverified label. Availability, Accuracy, and Build time are raw saved values, not fully decoded readiness ratings or percentages.
+**Cancel**, Escape, or the window close button discards all changes made during that visit to the manager. Before Apply, Cancel can undo a pending deletion. After applying and saving, use a retained backup if you need to restore the previous campaign.
 
-Creating, renaming, transferring, removing, and editing submarines are not available.
-
-> **Screenshot to add:** Submarine Manager with a state filter, selected submarine, and exact saved fields.
-
-In **0.9.9**, choose **Submarine Manager (WIP)** in the nation right-click menu. The WIP label marks the unfinished editing features; the existing read-only inventory still works.
+Submarine transfers are not available. Keep a campaign backup when trying changes, particularly when spawning later submarine types in an earlier era.
 
 ---
 [Home](https://github.com/JakeKen25/Privateer/wiki/Home) · [Troubleshooting and current limits](https://github.com/JakeKen25/Privateer/wiki/Troubleshooting-and-current-limits)
