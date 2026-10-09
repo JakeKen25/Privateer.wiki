@@ -1,6 +1,4 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
-**Privateer 0.9.9:** Includes the matrix, status indicators, and relationship actions described here. The older 0.9.8 release edits ordinary tension only.
+Open this manager by right-clicking a nation in the main window and choosing **Relationship Manager**.
 
 Relationship Manager edits ordinary tension and provides **Create Alliance**, **Break Treaty**, **Reset Tension to 0**, **Start War**, and **Ceasefire** actions. 
 
