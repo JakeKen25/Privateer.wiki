@@ -31,7 +31,7 @@ Close RTW3 and keep a known-good copy of the complete campaign folder. Apply cha
 - [Aircraft Manager](https://github.com/JakeKen25/Privateer/wiki/Aircraft-Manager)
 - [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager)
 
-- [Ship Spawner — local 0.9.10.1](Ship-Spawner)
+- [Ship Spawner — local 0.9.10.2](Ship-Spawner)
 
 ## Saving and help
 
@@ -42,7 +42,7 @@ Close RTW3 and keep a known-good copy of the complete campaign folder. Apply cha
 
 ## Current limits
 
-Aircraft creation still needs further in-game validation. The budget calculator shows estimates, including a ±10% monthly-balance planning range; actual results may fall outside that range. Submarine statistics use fixed built-in values. Ship Spawner is a placeholder in 0.9.10. Local version 0.9.10.1 adds [Copy from another save](Ship-Spawner); built-in designs remain unavailable.
+Aircraft creation still needs further in-game validation. The budget calculator shows estimates, including a ±10% monthly-balance planning range; actual results may fall outside that range. Submarine statistics use fixed built-in values. Ship Spawner is a placeholder in 0.9.10. Local version 0.9.10.2 adds [Copy from another save](Ship-Spawner); built-in designs remain unavailable.
 
 ## Feature requests, changes, and bug reports
 
