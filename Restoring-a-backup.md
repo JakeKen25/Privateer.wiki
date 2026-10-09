@@ -1,5 +1,3 @@
-> Documentation checked against **0.9.9**, October 7, 2026. [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status).
-
 Retained backup folders use the original slot name followed by `_backup_` and a timestamp. Find them beside the original save or in the custom Backup location. The Save confirmation reports the location.
 
 1. Close RTW3 and Privateer.
