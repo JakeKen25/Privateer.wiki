@@ -24,7 +24,7 @@ Dark mode is available in Settings. See [First launch and settings](First-launch
 - Submarines use fixed built-in statistics rather than values scaled to campaign technology or year. Submarine transfers are unavailable.
 - Carrier and air-group transfers are blocked.
 - War and ceasefire actions support player relationships. Ceasefire requires a single active opponent; AI-only wars and multi-opponent settlements are unavailable. These actions do not adjust war budgets.
-- Ship Spawner is a placeholder in the published 0.9.10 download. Local version 0.9.10.1 supports [Copy from another save](Ship-Spawner), with staged copies and Apply/Cancel. Built-in designs and custom-nation creation remain unavailable.
+- Ship Spawner is a placeholder in the published 0.9.10 download. Local version 0.9.10.2 supports [Copy from another save](Ship-Spawner), with staged copies and Apply/Cancel. Built-in designs and custom-nation creation remain unavailable.
 
 For previous versions and changes between releases, use the [release history](https://github.com/JakeKen25/Privateer/releases).
 
