@@ -2,11 +2,13 @@ Privateer is an unofficial Windows save editor for **Rule the Waves 3**. This wi
 
 **New user?** Begin with [Installing and updating Privateer](https://github.com/JakeKen25/Privateer/wiki/Installing-and-updating-Privateer), then follow [A first edit on a separate copy](https://github.com/JakeKen25/Privateer/wiki/A-first-edit-on-a-separate-copy).
 
-## Current release: Privateer 0.9.10
+## Current stable release: Privateer 0.9.10
 
-This wiki documents **Privateer 0.9.10**, the latest published release. [Download the Windows package](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.10).
+This wiki documents **Privateer 0.9.10**, the latest stable release. [Download the Windows package](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.10).
 
 It includes submarine spawning, renaming, deletion and repair, dark mode, diplomacy actions and the compact relations matrix, improved technology selection, corrected ship and colony handling, first-aircraft creation, and the simplified economy interface. See [Versions and feature status](https://github.com/JakeKen25/Privateer/wiki/Versions-and-feature-status) for remaining limitations.
+
+[Download Privateer 0.9.10.2 Beta](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.10.2-beta) adds cross-save ship copying for users who want to try the beta.
 
 ## Before editing
 
@@ -31,7 +33,7 @@ Close RTW3 and keep a known-good copy of the complete campaign folder. Apply cha
 - [Aircraft Manager](https://github.com/JakeKen25/Privateer/wiki/Aircraft-Manager)
 - [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager)
 
-- [Ship Spawner — local 0.9.10.2](Ship-Spawner)
+- [Ship Spawner — 0.9.10.2 Beta](Ship-Spawner)
 
 ## Saving and help
 
@@ -42,7 +44,7 @@ Close RTW3 and keep a known-good copy of the complete campaign folder. Apply cha
 
 ## Current limits
 
-Aircraft creation still needs further in-game validation. The budget calculator shows estimates, including a ±10% monthly-balance planning range; actual results may fall outside that range. Submarine statistics use fixed built-in values. Ship Spawner is a placeholder in 0.9.10. Local version 0.9.10.2 adds [Copy from another save](Ship-Spawner); built-in designs remain unavailable.
+Aircraft creation still needs further in-game validation. The budget calculator shows estimates, including a ±10% monthly-balance planning range; actual results may fall outside that range. Submarine statistics use fixed built-in values. Ship Spawner is a placeholder in 0.9.10. Version 0.9.10.2 Beta adds [Copy from another save](Ship-Spawner); built-in designs remain unavailable.
 
 ## Feature requests, changes, and bug reports
 
