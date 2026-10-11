@@ -19,7 +19,7 @@ Dark mode is available in Settings. See [First launch and settings](First-launch
 
 ## Beta release
 
-[Download Privateer 0.9.10.2 Beta](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.10.2-beta) adds Ship Spawner copying from another campaign. Copied ships use the receiving nation as their builder. Built-in designs remain unavailable. See [Ship Spawner](Ship-Spawner) for instructions.
+[Download Privateer 1.0 Beta](https://github.com/JakeKen25/Privateer/releases/tag/v1.0-beta) adds Ship Spawner copying from another campaign. Copied ships use the receiving nation as their builder. Built-in designs remain unavailable. See [Ship Spawner](Ship-Spawner) for instructions.
 
 ## Limits to know before editing
 
@@ -28,7 +28,7 @@ Dark mode is available in Settings. See [First launch and settings](First-launch
 - Submarines use fixed built-in statistics rather than values scaled to campaign technology or year. Submarine transfers are unavailable.
 - Carrier and air-group transfers are blocked.
 - War and ceasefire actions support player relationships. Ceasefire requires a single active opponent; AI-only wars and multi-opponent settlements are unavailable. These actions do not adjust war budgets.
-- Ship Spawner is a placeholder in the published 0.9.10 download. Version 0.9.10.2 Beta supports [Copy from another save](Ship-Spawner), with staged copies and Apply/Cancel. Built-in designs and custom-nation creation remain unavailable.
+- Ship Spawner is a placeholder in the published 0.9.10 download. Version 1.0 Beta supports [Copy from another save](Ship-Spawner), with staged copies and Apply/Cancel. Built-in designs and custom-nation creation remain unavailable.
 
 For previous versions and changes between releases, use the [release history](https://github.com/JakeKen25/Privateer/releases).
 
