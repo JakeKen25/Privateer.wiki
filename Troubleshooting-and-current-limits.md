@@ -39,7 +39,7 @@ Spawn, Rename, Delete and Repair remain pending until you choose **Apply**. Canc
 - Aircraft creation is available, with in-game validation still pending.
 - The budget calculator remains an estimate while its base calculations are reviewed.
 - Submarine Manager supports spawning, renaming, deletion and repair. New submarines use fixed statistics, without scaling to campaign technology or year; transfers are unavailable.
-- Ship Spawner is a placeholder in 0.9.10. For local version 0.9.10.2, see [Ship Spawner](Ship-Spawner) for copying from another save. Built-in designs are unavailable.
+- Ship Spawner is a placeholder in 0.9.10. For version 0.9.10.2 Beta, see [Ship Spawner](Ship-Spawner) for copying from another save. Built-in designs are unavailable.
 - Carrier and air-group transfers remain blocked.
 - AI-only war editing and multi-opponent ceasefires are unavailable. War-budget adjustments are outside the relationship actions' scope.
 - Custom-nation creation is not included in this build.
