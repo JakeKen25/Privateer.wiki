@@ -23,7 +23,7 @@
 - [Aircraft Manager](https://github.com/JakeKen25/Privateer/wiki/Aircraft-Manager)
 - [Submarine Manager](https://github.com/JakeKen25/Privateer/wiki/Submarine-Manager)
 
-- [Ship Spawner — 0.9.10.2 Beta](https://github.com/JakeKen25/Privateer/wiki/Ship-Spawner)
+- [Ship Spawner — 1.0 Beta](https://github.com/JakeKen25/Privateer/wiki/Ship-Spawner)
 
 ## Saving and help
 
