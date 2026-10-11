@@ -1,4 +1,4 @@
-**Available in local version 0.9.10.2.** The published 0.9.10 download still has a Ship Spawner placeholder.
+**Available in Privateer 0.9.10.2 Beta.** [Download Privateer 0.9.10.2 Beta](https://github.com/JakeKen25/Privateer/releases/tag/v0.9.10.2-beta). The published 0.9.10 download still has a Ship Spawner placeholder.
 
 Ship Spawner copies ships from a different campaign into the nation you select. It leaves the source campaign unchanged.
 
