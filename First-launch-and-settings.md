@@ -13,6 +13,15 @@ Open **Settings** at the bottom right of the main window to change these prefere
 
 <img width="630" height="397" alt="image" src="https://github.com/user-attachments/assets/a4437eab-845e-4ab9-bcb5-b58c8d577738" />
 
+## SDF design locations
+
+In the **local 1.0.2 Beta test build**, Ship Spawner's **Import from SDF file** uses these settings for its two source choices:
+
+- **Custom designs:** the **Custom Files** folder beside the configured **Save** folder. Select **Save**, not **Custom Files**, in Settings. If this setting is blank, Privateer derives the location from the loaded campaign.
+- **Installed designs:** the **Designs** folder inside the configured game installation. Set **Rule the Waves 3 location** to the game root, not its Designs subfolder.
+
+If a folder is missing, Privateer shows its expected location so you can correct Settings. Older SDF formats may still be unsupported. These source choices are not included in the published 1.0 Beta download yet.
+
 ## Dark mode
 
 Enable **Dark mode** in Settings and choose **Apply**. The theme changes immediately and is remembered on the next launch. Clear the checkbox and Apply to return to light mode, the default. Cancel leaves the theme unchanged.
