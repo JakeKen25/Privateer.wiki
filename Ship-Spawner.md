@@ -32,10 +32,10 @@ The operation does not directly change funds, technology, or the campaign date. 
 
 ## Import from an SDF file
 
-**Available in the local 1.0.1 Beta test build; not included in the published 1.0 Beta download yet.**
+**Available in the local 1.0.2 Beta test build; not included in the published 1.0 Beta download yet.**
 
 1. Open the destination campaign and choose the receiving nation's **Ship Spawner (WIP)**.
-2. Choose **Import from SDF file**, then **Browse SDF…**. Your game's **Custom Files** folder is the default location.
+2. Choose **Import from SDF file**, then **Custom designs…** or **Installed designs…**. Custom designs opens **Custom Files** beside the **Save game location** configured in Settings. Installed designs opens **Designs** inside the configured **Rule the Waves 3 location**.
 3. Select a design and enter **Number of copies** (1–100). The preview shows the names and class that will be created.
 4. Choose **Apply**, then **Save** or **Save As** from the main window. Cancel, Escape, or closing the import window discards your selection.
 
