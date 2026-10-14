@@ -6,7 +6,7 @@ Ship Spawner copies ships from a different campaign into the nation you select. 
 
 1. Open the **destination** campaign in Privateer.
 2. Right-click the nation that should receive the copies and choose **Ship Spawner (WIP)**.
-3. Choose **Copy from another save**. The second option, **Use built-in designs**, is not available yet.
+3. Choose **Copy from another save**. **Use built-in designs** is not available yet.
 4. Choose **Browse source…** and select a different campaign's complete Game folder.
 5. Choose the **Source nation**, then use **Search** to find ships by name, class, type, or other displayed information. Click column headings to sort.
 
@@ -30,9 +30,24 @@ Existing history text is retained. Ordinary transfers within a save still preser
 
 The operation does not directly change funds, technology, or the campaign date. It does not copy officers or fleet divisions.
 
+## Import from an SDF file
+
+**Available in the local 1.0.1 Beta test build; not included in the published 1.0 Beta download yet.**
+
+1. Open the destination campaign and choose the receiving nation's **Ship Spawner (WIP)**.
+2. Choose **Import from SDF file**, then **Browse SDF…**. Your game's **Custom Files** folder is the default location.
+3. Select a design and enter **Number of copies** (1–100). The preview shows the names and class that will be created.
+4. Choose **Apply**, then **Save** or **Save As** from the main window. Cancel, Escape, or closing the import window discards your selection.
+
+Ships are named **Privateer XX Y**, where XX is the ship type and Y continues above the highest existing number for that type in the receiving nation. For example: **Privateer DD 1**, **Privateer DD 2**. Each batch shares a new numbered class, such as **Destroyer 2**, **Battleship 7**, or **Light Cruiser 1**. Later batches receive the next class number.
+
+Imports arrive completed and active in the receiving nation's home area. They use that nation as builder and the campaign's current year as their service year. They have default crew, no commander, and no prior service history. Aircraft facilities and capacity are retained, but no aircraft are assigned. Importing does not deduct funds or adjust the design to the nation's technology. The source SDF remains unchanged, and no other campaign is needed.
+
+This first version accepts the current SDF layout used in the tested export. Older or unrecognized layouts are rejected; try exporting the design again from the current game. SDF import remains experimental across other ship types, especially carriers. Verify your imported ships in RTW3 before continuing your campaign.
+
 ## Current limits
 
-Carriers and other ships with aircraft capacity cannot be copied. Sunk, scrapped, museum, and other historical ships are unavailable. Unsupported save formats or missing dependencies produce an error without applying part of the batch.
+When copying from another save, carriers and other ships with aircraft capacity cannot be copied. Sunk, scrapped, museum, and other historical ships are unavailable. Unsupported save formats or missing dependencies produce an error without applying part of the batch.
 
 Keep a backup and check the result in RTW3 before continuing your campaign, particularly when copying later equipment into an earlier era.
 
