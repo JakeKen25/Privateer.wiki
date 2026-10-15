@@ -32,7 +32,7 @@ The operation does not directly change funds, technology, or the campaign date. 
 
 ## Import from an SDF file
 
-**Available in the local 1.0.2 Beta test build; not included in the published 1.0 Beta download yet.**
+**Available in the local 1.0.3 Beta test build; not included in the published 1.0 Beta download yet.**
 
 1. Open the destination campaign and choose the receiving nation's **Ship Spawner (WIP)**.
 2. Choose **Import from SDF file**, then **Custom designs…** or **Installed designs…**. Custom designs opens **Custom Files** beside the **Save game location** configured in Settings. Installed designs opens **Designs** inside the configured **Rule the Waves 3 location**.
@@ -43,7 +43,7 @@ Ships are named **Privateer XX Y**, where XX is the ship type and Y continues ab
 
 Imports arrive completed and active in the receiving nation's home area. They use that nation as builder and the campaign's current year as their service year. They have default crew, no commander, and no prior service history. Aircraft facilities and capacity are retained, but no aircraft are assigned. Importing does not deduct funds or adjust the design to the nation's technology. The source SDF remains unchanged, and no other campaign is needed.
 
-This first version accepts the current SDF layout used in the tested export. Older or unrecognized layouts are rejected; try exporting the design again from the current game. SDF import remains experimental across other ship types, especially carriers. Verify your imported ships in RTW3 before continuing your campaign.
+The importer accepts current SDF exports and the common older layout used by installed RTW3 ship designs. It supplies defaults for the deck-color and high-spotting fields omitted by those older designs. Unknown layouts and non-ship designs are rejected. SDF import remains experimental across other ship types, especially carriers. Verify imported ships in RTW3 before continuing your campaign.
 
 ## Current limits
 
