@@ -32,14 +32,14 @@ The operation does not directly change funds, technology, or the campaign date. 
 
 ## Import from an SDF file
 
-**Available in the local 1.0.3 Beta test build; not included in the published 1.0 Beta download yet.**
+**Available in the local 1.0.4 Beta test build; not included in the published 1.0 Beta download yet.**
 
 1. Open the destination campaign and choose the receiving nation's **Ship Spawner (WIP)**.
 2. Choose **Import from SDF file**, then **Custom designs…** or **Installed designs…**. Custom designs opens **Custom Files** beside the **Save game location** configured in Settings. Installed designs opens **Designs** inside the configured **Rule the Waves 3 location**.
-3. Select a design and enter **Number of copies** (1–100). The preview shows the names and class that will be created.
+3. Select a design and enter **Number of copies** (1–100). The form pre-fills a suggested class name and one suggested name for each ship. Edit **Class name** to set the shared class for this batch, and edit each individual ship-name field as needed. Changing the copy count adds or removes ship-name fields to match. Names must be filled in and unique within the receiving nation.
 4. Choose **Apply**, then **Save** or **Save As** from the main window. Cancel, Escape, or closing the import window discards your selection.
 
-Ships are named **Privateer XX Y**, where XX is the ship type and Y continues above the highest existing number for that type in the receiving nation. For example: **Privateer DD 1**, **Privateer DD 2**. Each batch shares a new numbered class, such as **Destroyer 2**, **Battleship 7**, or **Light Cruiser 1**. Later batches receive the next class number.
+By default, ship names follow **Privateer XX Y**, where XX is the ship type and Y continues above the highest existing number for that type in the receiving nation. For example: **Privateer DD 1**, **Privateer DD 2**. The suggested shared class follows **TYPE NAME N**, such as **Destroyer 2**, **Battleship 7**, or **Light Cruiser 1**. You can replace the suggested names and class before applying the batch.
 
 Imports arrive completed and active in the receiving nation's home area. They use that nation as builder and the campaign's current year as their service year. They have default crew, no commander, and no prior service history. Aircraft facilities and capacity are retained, but no aircraft are assigned. Importing does not deduct funds or adjust the design to the nation's technology. The source SDF remains unchanged, and no other campaign is needed.
 
