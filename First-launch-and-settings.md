@@ -15,7 +15,7 @@ Open **Settings** at the bottom right of the main window to change these prefere
 
 ## SDF design locations
 
-In the **local 1.0.3 Beta test build**, Ship Spawner's **Import from SDF file** uses these settings for its two source choices:
+In the **local 1.0.4 Beta test build**, Ship Spawner's **Import from SDF file** uses these settings for its two source choices:
 
 - **Custom designs:** the **Custom Files** folder beside the configured **Save** folder. Select **Save**, not **Custom Files**, in Settings. If this setting is blank, Privateer derives the location from the loaded campaign.
 - **Installed designs:** the **Designs** folder inside the configured game installation. Set **Rule the Waves 3 location** to the game root, not its Designs subfolder.
