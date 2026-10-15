@@ -15,12 +15,12 @@ Open **Settings** at the bottom right of the main window to change these prefere
 
 ## SDF design locations
 
-In the **local 1.0.4 Beta test build**, Ship Spawner's **Import from SDF file** uses these settings for its two source choices:
+In the **1.0.1 Beta prerelease**, Ship Spawner's **Import from SDF file** uses these settings for its two source choices:
 
 - **Custom designs:** the **Custom Files** folder beside the configured **Save** folder. Select **Save**, not **Custom Files**, in Settings. If this setting is blank, Privateer derives the location from the loaded campaign.
 - **Installed designs:** the **Designs** folder inside the configured game installation. Set **Rule the Waves 3 location** to the game root, not its Designs subfolder.
 
-If a folder is missing, Privateer shows its expected location so you can correct Settings. The importer supports the common older SDF layout used by installed ship designs; unknown layouts and non-ship designs remain unsupported. These source choices are not included in the published 1.0 Beta download yet.
+If a folder is missing, Privateer shows its expected location so you can correct Settings. The importer supports current SDF exports and the common older layout used by installed ship designs; unknown layouts and non-ship designs remain unsupported. SDF import is experimental across ship types, especially carriers. Back up the campaign and verify imported ships in RTW3.
 
 ## Dark mode
 
