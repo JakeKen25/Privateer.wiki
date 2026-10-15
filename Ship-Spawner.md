@@ -1,16 +1,16 @@
-**Available in Privateer 1.0 Beta.** [Download Privateer 1.0 Beta](https://github.com/JakeKen25/Privateer/releases/tag/v1.0-beta). The published 0.9.10 download still has a Ship Spawner placeholder.
+**Available in Privateer 1.0.1 Beta prerelease.** [Download the prerelease](https://github.com/JakeKen25/Privateer/releases/tag/v1.0.1-beta). The published 0.9.10 stable release does not include Ship Spawner.
 
-Ship Spawner copies ships from a different campaign into the nation you select. It leaves the source campaign unchanged.
+Ship Spawner lets you copy ships from another campaign or import ships from an SDF design into the nation you select. The source save or design file remains unchanged.
 
 ## Choose a source
 
 1. Open the **destination** campaign in Privateer.
-2. Right-click the nation that should receive the copies and choose **Ship Spawner (WIP)**.
-3. Choose **Copy from another save**. **Use built-in designs** is not available yet.
-4. Choose **Browse source…** and select a different campaign's complete Game folder.
-5. Choose the **Source nation**, then use **Search** to find ships by name, class, type, or other displayed information. Click column headings to sort.
+2. Right-click the nation that should receive the ships and choose **Ship Spawner**.
+3. Choose **Copy from another save** or **Import from SDF file**.
+4. For a save copy, choose **Browse source…** and select a different campaign's complete Game folder. For SDF import, choose **Custom designs…** or **Installed designs…**. Custom designs opens **Custom Files** beside the **Save game location** configured in Settings. Installed designs opens **Designs** inside the configured **Rule the Waves 3 location**.
+5. For a save copy, choose the **Source nation**, then use **Search** to find ships by name, class, type, or other displayed information. Click column headings to sort.
 
-## Select and save copies
+## Copy ships from another save
 
 1. Select one or more ships. Use Ctrl-click for separate rows or Shift-click for a range.
 2. Choose **Stage selected**. The Pending copy column shows your choices. You can stage ships from several source nations in the same batch.
@@ -20,21 +20,17 @@ Ship Spawner copies ships from a different campaign into the nation you select. 
 
 **Cancel**, Escape, or closing the copy window discards pending choices. Changing the source campaign asks before discarding a pending batch. Nothing is written to the source save.
 
-## What the copy keeps and changes
+## What a copied ship keeps and changes
 
 Copies use the receiving nation as their builder. They keep the class, equipment, crew, history, build year, damage, fleet status, and construction progress. Equipment is not scaled to the destination's technology or date. A ship under construction remains under construction and may incur construction costs in-game.
 
 Each copy receives a new identity and the required design data. It appears in the receiving nation's home area, without a commander or movement orders. Its original name is retained unless already used by that nation's roster; duplicates receive a suffix such as **(copy 2)**.
 
-Existing history text is retained. Ordinary transfers within a save still preserve the original builder.
+Existing history text is retained. Ordinary transfers within a save still preserve the original builder. The operation does not directly change funds, technology, or the campaign date. It does not copy officers or fleet divisions.
 
-The operation does not directly change funds, technology, or the campaign date. It does not copy officers or fleet divisions.
+## Import ships from an SDF file
 
-## Import from an SDF file
-
-**Available in the local 1.0.4 Beta test build; not included in the published 1.0 Beta download yet.**
-
-1. Open the destination campaign and choose the receiving nation's **Ship Spawner (WIP)**.
+1. Open the destination campaign and choose the receiving nation's **Ship Spawner**.
 2. Choose **Import from SDF file**, then **Custom designs…** or **Installed designs…**. Custom designs opens **Custom Files** beside the **Save game location** configured in Settings. Installed designs opens **Designs** inside the configured **Rule the Waves 3 location**.
 3. Select a design and enter **Number of copies** (1–100). The form pre-fills a suggested class name and one suggested name for each ship. Edit **Class name** to set the shared class for this batch, and edit each individual ship-name field as needed. Changing the copy count adds or removes ship-name fields to match. Names must be filled in and unique within the receiving nation.
 4. Choose **Apply**, then **Save** or **Save As** from the main window. Cancel, Escape, or closing the import window discards your selection.
