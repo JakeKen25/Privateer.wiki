@@ -1,4 +1,4 @@
-**Available in Privateer 1.0.1 Beta prerelease.** [Download the prerelease](https://github.com/JakeKen25/Privateer/releases/tag/v1.0.1-beta). The published 0.9.10 stable release does not include Ship Spawner.
+**Available in Privateer 1.0.5 Beta prerelease.** [Download the prerelease](https://github.com/JakeKen25/Privateer/releases/tag/v1.0.5-beta). The published 0.9.10 stable release does not include Ship Spawner.
 
 Ship Spawner lets you copy ships from another campaign or import ships from an SDF design into the nation you select. The source save or design file remains unchanged.
 
